@@ -1,5 +1,18 @@
-# Okta-Administration-and-Governance-Lab
 # Okta Identity Administration & Governance Lab
+
+An identity and access management portfolio lab covering secure authentication, lifecycle administration, group-based access, and governance in Okta.
+
+## Recruiter snapshot
+
+| Area | Demonstrated capability |
+|---|---|
+| Authentication | SSO and MFA policy configuration |
+| Lifecycle | Provisioning, updates, and deprovisioning workflows |
+| Authorization | Group-based RBAC and least-privilege access |
+| Governance | Access reviews and entitlement validation |
+| Operations | Authentication and provisioning troubleshooting |
+
+> All screenshots and walkthrough material should use synthetic identities and redacted tenant data. No production users or credentials belong in this repository.
 
 ## Overview
 
@@ -142,13 +155,14 @@ Throughout the lab, the following IAM issues were analyzed and resolved:
 
 Successfully designed and administered an Okta-based IAM environment capable of supporting secure authentication, access management, user lifecycle automation, and identity governance processes. This lab strengthened practical knowledge of enterprise IAM operations, security controls, and identity administration best practices.
 
-## Lab Walkthroughs
-[lab walkthrough](https://youtu.be/q0sBwIqFUV8)
+## Lab walkthrough
+
+[Watch the project walkthrough](https://youtu.be/q0sBwIqFUV8)
 
 ## Author
 
 **Robert Noord Jr.**
 
-* GitHub: https://github.com/rjnoord
-* LinkedIn: https://www.linkedin.com/in/rjnoord
-* YouTube: https://youtube.com/@iamrjnoord
+* [GitHub](https://github.com/rjnoord)
+* [LinkedIn](https://www.linkedin.com/in/rjnoord)
+* [YouTube](https://youtube.com/@iamrjnoord)
